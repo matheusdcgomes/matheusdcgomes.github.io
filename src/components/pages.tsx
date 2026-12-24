@@ -29,7 +29,7 @@ export function HomePage({ lang }: { lang: Lang }) {
     <Shell lang={lang} route="/">
       <div className="wrap hero">
         <div>
-          <p className="hello"><Image src="/matheus-gomes.webp" alt={t.photoAlt} width={64} height={64} priority />{t.hello}</p>
+          <p className="hello"><Image src="/matheus-gomes-192.webp" alt={t.photoAlt} width={64} height={64} priority />{t.hello}</p>
           <h1>{t.headline}</h1>
           <p className="intro">{profile.intro[lang]}</p>
           <div className="actions">
