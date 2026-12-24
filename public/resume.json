@@ -4,7 +4,7 @@
     "name": "Matheus de Carlo Gomes",
     "label": "Junior Backend Developer",
     "email": "matheus.carlo2015@gmail.com",
-    "url": "https://matheusgomeesdev.github.io",
+    "url": "https://matheusdcgomes.github.io",
     "summary": "I build and maintain a production system at GovPass, from the database and REST API to the web interface. In 1.5 years there I went from intern to full-time developer.",
     "location": {
       "city": "Curitiba",
@@ -18,8 +18,8 @@
       },
       {
         "network": "GitHub",
-        "username": "MatheusGomeesDev",
-        "url": "https://github.com/MatheusGomeesDev"
+        "username": "matheusdcgomes",
+        "url": "https://github.com/matheusdcgomes"
       }
     ]
   },
@@ -167,7 +167,7 @@
       ],
       "startDate": "2026-08",
       "endDate": "2026-12",
-      "url": "https://matheusgomeesdev.github.io/projects/saferoute/"
+      "url": "https://matheusdcgomes.github.io/projects/saferoute/"
     }
   ]
 }

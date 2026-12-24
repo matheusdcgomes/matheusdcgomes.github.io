@@ -6,7 +6,7 @@ import savedGitlab from "@/data/gitlab.json";
 
 type Days = Record<string, number>;
 const DAY = 86400000;
-const SOURCE = "https://raw.githubusercontent.com/MatheusGomeesDev/MatheusGomeesDev/main/data";
+const SOURCE = "https://raw.githubusercontent.com/matheusdcgomes/matheusdcgomes/main/data";
 const iso = (time: number) => new Date(time).toISOString().slice(0, 10);
 const level = (n: number) => (n === 0 ? 0 : n === 1 ? 1 : n <= 3 ? 2 : n <= 7 ? 3 : 4);
 

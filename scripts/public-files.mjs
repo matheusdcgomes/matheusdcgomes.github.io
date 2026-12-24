@@ -36,7 +36,7 @@ ${REPOS_PUBLIC ? `- [SafeRoute API source code](${profile.github}/Safe-Route-API
 writeFileSync("public/resume.json", JSON.stringify({
   $schema: "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
   basics: { name: profile.name, label: profile.role[l], email: profile.email, url: SITE, summary: profile.intro[l], location: { city: "Curitiba", region: "Paraná", countryCode: "BR" },
-    profiles: [{ network: "LinkedIn", url: profile.linkedin }, { network: "GitHub", username: "MatheusGomeesDev", url: profile.github }] },
+    profiles: [{ network: "LinkedIn", url: profile.linkedin }, { network: "GitHub", username: "matheusdcgomes", url: profile.github }] },
   work: [
     { name: "GovPass", position: jobs[0].title[l], startDate: "2026-01", highlights: jobs[0].items.map((i) => i[l]) },
     { name: "GovPass", position: jobs[1].title[l], startDate: "2025-06", endDate: "2025-12", highlights: jobs[1].items.map((i) => i[l]) },

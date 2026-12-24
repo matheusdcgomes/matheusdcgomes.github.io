@@ -1,14 +1,14 @@
 export type Lang = "en" | "pt";
 type Text = Record<Lang, string>;
 
-export const SITE = "https://matheusgomeesdev.github.io";
+export const SITE = "https://matheusdcgomes.github.io";
 export const REPOS_PUBLIC = true;
 
 export const profile = {
   name: "Matheus de Carlo Gomes",
   email: "matheus.carlo2015@gmail.com",
   linkedin: "https://www.linkedin.com/in/matheusgomesdev/",
-  github: "https://github.com/MatheusGomeesDev",
+  github: "https://github.com/matheusdcgomes",
   role: { en: "Junior Backend Developer", pt: "Desenvolvedor Back-end Júnior" } as Text,
   stack: "Java, Spring Boot, PostgreSQL",
   intro: {

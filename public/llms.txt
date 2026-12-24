@@ -44,15 +44,15 @@
 
 ## Projects
 
-- [SafeRoute](https://matheusgomeesdev.github.io/projects/saferoute/): A mobile app and API that let hikers send an SOS without signal and help rescue teams split the search area. The capstone was done in a group. I wrote the code of the API and the app.
-- [GovPass](https://matheusgomeesdev.github.io/projects/govpass/): Features in production for billing, quoting, document reading and portal automation, from the database to the screen. I work in a team and take features from the database to production.
-- [SafeRoute API source code](https://github.com/MatheusGomeesDev/Safe-Route-API): Java, Spring Boot, PostgreSQL
-- [SafeRoute app source code](https://github.com/MatheusGomeesDev/Safe-Route-APP): Flutter
+- [SafeRoute](https://matheusdcgomes.github.io/projects/saferoute/): A mobile app and API that let hikers send an SOS without signal and help rescue teams split the search area. The capstone was done in a group. I wrote the code of the API and the app.
+- [GovPass](https://matheusdcgomes.github.io/projects/govpass/): Features in production for billing, quoting, document reading and portal automation, from the database to the screen. I work in a team and take features from the database to production.
+- [SafeRoute API source code](https://github.com/matheusdcgomes/Safe-Route-API): Java, Spring Boot, PostgreSQL
+- [SafeRoute app source code](https://github.com/matheusdcgomes/Safe-Route-APP): Flutter
 
 ## Links
 
-- [Resume (PDF)](https://matheusgomeesdev.github.io/matheus-gomes-cv-en.pdf)
-- [Resume (JSON)](https://matheusgomeesdev.github.io/resume.json)
+- [Resume (PDF)](https://matheusdcgomes.github.io/matheus-gomes-cv-en.pdf)
+- [Resume (JSON)](https://matheusdcgomes.github.io/resume.json)
 - [LinkedIn](https://www.linkedin.com/in/matheusgomesdev/)
-- [GitHub](https://github.com/MatheusGomeesDev)
-- [Portuguese version](https://matheusgomeesdev.github.io/pt/)
+- [GitHub](https://github.com/matheusdcgomes)
+- [Portuguese version](https://matheusdcgomes.github.io/pt/)

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://matheusgomeesdev.github.io/sitemap.xml
+Sitemap: https://matheusdcgomes.github.io/sitemap.xml
