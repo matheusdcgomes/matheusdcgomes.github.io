@@ -1,0 +1,173 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Matheus de Carlo Gomes",
+    "label": "Junior Backend Developer",
+    "email": "matheus.carlo2015@gmail.com",
+    "url": "https://matheusgomeesdev.github.io",
+    "summary": "I build and maintain a production system at GovPass, from the database and REST API to the web interface. In 1.5 years there I went from intern to full-time developer.",
+    "location": {
+      "city": "Curitiba",
+      "region": "Paraná",
+      "countryCode": "BR"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "url": "https://www.linkedin.com/in/matheusgomesdev/"
+      },
+      {
+        "network": "GitHub",
+        "username": "MatheusGomeesDev",
+        "url": "https://github.com/MatheusGomeesDev"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "GovPass",
+      "position": "Junior Software Developer",
+      "startDate": "2026-01",
+      "highlights": [
+        "Fixed the billing calculation and changed it to run in real time, so invoices match what was used.",
+        "Built a quoting module with a kanban board, PDF documents and customer messages.",
+        "Automated requests and status checks on external web portals with Selenium.",
+        "Built a PDF reader that extracts vehicle data and replaced manual typing.",
+        "Upgraded Spring Boot and moved the GitLab CI pipeline to Java 21."
+      ]
+    },
+    {
+      "name": "GovPass",
+      "position": "Software Developer Intern",
+      "startDate": "2025-06",
+      "endDate": "2025-12",
+      "highlights": [
+        "Worked on production code with Java, Spring Boot and SQL, including the first version of the billing routes.",
+        "Moved from small fixes to complete features and was hired full-time."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Universidade Tuiuti do Paraná",
+      "area": "Systems Analysis and Development",
+      "studyType": "Technology degree (Tecnólogo)",
+      "startDate": "2024-06",
+      "endDate": "2026-12"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Java",
+      "keywords": [
+        "work: Main language, every day; capstone: Whole API, on Java 21"
+      ]
+    },
+    {
+      "name": "Spring Boot",
+      "keywords": [
+        "work: Features, upgrades and scheduled jobs; capstone: Spring Boot 4 in three Maven modules"
+      ]
+    },
+    {
+      "name": "REST APIs",
+      "keywords": [
+        "work: Public API used by customers, with OpenAPI; capstone: API that serves the mobile app"
+      ]
+    },
+    {
+      "name": "Spring Security",
+      "keywords": [
+        "work: Permissions per user and features per customer; capstone: JWT, BCrypt and three access roles"
+      ]
+    },
+    {
+      "name": "PostgreSQL",
+      "keywords": [
+        "work: Schema changes, queries and indexes; capstone: Schema, constraints and indexes"
+      ]
+    },
+    {
+      "name": "Spring Data JPA",
+      "keywords": [
+        "work: Repositories and custom queries; capstone: Entities and repositories"
+      ]
+    },
+    {
+      "name": "JasperReports and PDF",
+      "keywords": [
+        "work: Customer documents, PDF reading and digital signature"
+      ]
+    },
+    {
+      "name": "JUnit and Mockito",
+      "keywords": [
+        "work: Tests for business rules; capstone: Tests for services and access rules"
+      ]
+    },
+    {
+      "name": "Selenium",
+      "keywords": [
+        "work: Automation of external web portals"
+      ]
+    },
+    {
+      "name": "Git and GitLab CI",
+      "keywords": [
+        "work: Merge requests and pipeline on Java 21; capstone: Versioned with Git"
+      ]
+    },
+    {
+      "name": "Docker",
+      "keywords": [
+        "capstone: API, database and demo data in one command"
+      ]
+    },
+    {
+      "name": "AWS EC2",
+      "keywords": [
+        "capstone: Deployed for the final presentation"
+      ]
+    },
+    {
+      "name": "Vue 3 and TypeScript",
+      "keywords": [
+        "work: Screens, forms, kanban and dashboards"
+      ]
+    },
+    {
+      "name": "Flutter",
+      "keywords": [
+        "capstone: App with maps, GPS and offline queue"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Portuguese",
+      "fluency": "Native"
+    },
+    {
+      "language": "English",
+      "fluency": "Advanced"
+    }
+  ],
+  "projects": [
+    {
+      "name": "SafeRoute",
+      "description": "A mobile app and API that let hikers send an SOS without signal and help rescue teams split the search area. The capstone was done in a group. I wrote the code of the API and the app.",
+      "keywords": [
+        "Java 21",
+        "Spring Boot 4",
+        "PostgreSQL",
+        "Docker",
+        "AWS EC2",
+        "Flutter",
+        "SQLite"
+      ],
+      "startDate": "2026-08",
+      "endDate": "2026-12",
+      "url": "https://matheusgomeesdev.github.io/projects/saferoute/"
+    }
+  ]
+}

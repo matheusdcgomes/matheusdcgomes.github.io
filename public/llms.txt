@@ -1,0 +1,56 @@
+# Matheus de Carlo Gomes
+
+> Junior Backend Developer. Main stack: Java, Spring Boot, PostgreSQL. I build and maintain a production system at GovPass, from the database and REST API to the web interface. In 1.5 years there I went from intern to full-time developer.
+
+- Now: Junior Software Developer, GovPass
+- Experience: Since June 2025
+- Main stack: Java, Spring Boot, PostgreSQL
+- Education: Systems Analysis and Development, 2026
+- Languages: Portuguese (native), English (advanced)
+- Location: Curitiba, Brazil (UTC-3)
+- Email: matheus.carlo2015@gmail.com
+
+## Experience
+
+### Junior Software Developer, GovPass (Jan 2026 – Present)
+
+- Fixed the billing calculation and changed it to run in real time, so invoices match what was used.
+- Built a quoting module with a kanban board, PDF documents and customer messages.
+- Automated requests and status checks on external web portals with Selenium.
+- Built a PDF reader that extracts vehicle data and replaced manual typing.
+- Upgraded Spring Boot and moved the GitLab CI pipeline to Java 21.
+
+### Software Developer Intern, GovPass (Jun 2025 – Dec 2025)
+
+- Worked on production code with Java, Spring Boot and SQL, including the first version of the billing routes.
+- Moved from small fixes to complete features and was hired full-time.
+
+## Skills and where they were used
+
+- Java: work: Main language, every day; capstone: Whole API, on Java 21
+- Spring Boot: work: Features, upgrades and scheduled jobs; capstone: Spring Boot 4 in three Maven modules
+- REST APIs: work: Public API used by customers, with OpenAPI; capstone: API that serves the mobile app
+- Spring Security: work: Permissions per user and features per customer; capstone: JWT, BCrypt and three access roles
+- PostgreSQL: work: Schema changes, queries and indexes; capstone: Schema, constraints and indexes
+- Spring Data JPA: work: Repositories and custom queries; capstone: Entities and repositories
+- JasperReports and PDF: work: Customer documents, PDF reading and digital signature
+- JUnit and Mockito: work: Tests for business rules; capstone: Tests for services and access rules
+- Selenium: work: Automation of external web portals
+- Git and GitLab CI: work: Merge requests and pipeline on Java 21; capstone: Versioned with Git
+- Docker: capstone: API, database and demo data in one command
+- AWS EC2: capstone: Deployed for the final presentation
+- Vue 3 and TypeScript: work: Screens, forms, kanban and dashboards
+- Flutter: capstone: App with maps, GPS and offline queue
+
+## Projects
+
+- [SafeRoute](https://matheusgomeesdev.github.io/projects/saferoute/): A mobile app and API that let hikers send an SOS without signal and help rescue teams split the search area. The capstone was done in a group. I wrote the code of the API and the app.
+- [GovPass](https://matheusgomeesdev.github.io/projects/govpass/): Features in production for billing, quoting, document reading and portal automation, from the database to the screen. I work in a team and take features from the database to production.
+
+## Links
+
+- [Resume (PDF)](https://matheusgomeesdev.github.io/matheus-gomes-cv-en.pdf)
+- [Resume (JSON)](https://matheusgomeesdev.github.io/resume.json)
+- [LinkedIn](https://www.linkedin.com/in/matheusgomesdev/)
+- [GitHub](https://github.com/MatheusGomeesDev)
+- [Portuguese version](https://matheusgomeesdev.github.io/pt/)
