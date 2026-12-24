@@ -12,7 +12,7 @@ export const dynamicParams = false;
 export const generateStaticParams = () => projects.map(({ slug }) => ({ slug }));
 export async function generateMetadata({ params }: Props) {
   const p = await find(params);
-  return pageMeta("pt", `/projects/${p.slug}/`, `${p.name} | ${profile.name}`, p.summary.pt);
+  return pageMeta("pt", `/projects/${p.slug}/`, `${p.name} | ${profile.name}`, p.summary.pt, p.slug === "saferoute" ? "/og-saferoute.png" : undefined);
 }
 export default async function Page({ params }: Props) {
   return <ProjectPage lang="pt" project={await find(params)} />;

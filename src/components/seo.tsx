@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import { jobs, path, profile, projects, SITE, skills, type Lang } from "@/data/content";
 
-export const pageMeta = (lang: Lang, route: string, title: string, description: string): Metadata => ({
+export const pageMeta = (lang: Lang, route: string, title: string, description: string, image = "/og.png"): Metadata => ({
   metadataBase: new URL(SITE),
   title, description,
   alternates: { canonical: path(lang, route), languages: { en: path("en", route), "pt-BR": path("pt", route), "x-default": path("en", route) } },
-  openGraph: { type: "website", locale: lang === "en" ? "en_US" : "pt_BR", url: path(lang, route), siteName: profile.name, title, description, images: [{ url: "/og.png", width: 1200, height: 630, alt: `${profile.name}, ${profile.role[lang]}` }] },
+  openGraph: { type: "website", locale: lang === "en" ? "en_US" : "pt_BR", url: path(lang, route), siteName: profile.name, title, description, images: [{ url: image, width: 1200, height: 630, alt: title }] },
   icons: { icon: "/icon.svg" },
   twitter: { card: "summary_large_image" },
 });
