@@ -2,7 +2,7 @@ export type Lang = "en" | "pt";
 type Text = Record<Lang, string>;
 
 export const SITE = "https://matheusgomeesdev.github.io";
-export const REPOS_PUBLIC = false;
+export const REPOS_PUBLIC = true;
 
 export const profile = {
   name: "Matheus de Carlo Gomes",

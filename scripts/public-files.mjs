@@ -1,6 +1,6 @@
 // Writes the files that search engines and AI tools read: llms.txt, resume.json, sitemap.xml and robots.txt.
 import { writeFileSync } from "node:fs";
-import { jobs, profile, projects, SITE, skills, ui } from "../src/data/content.ts";
+import { jobs, profile, projects, REPOS_PUBLIC, SITE, skills, ui } from "../src/data/content.ts";
 
 const l = "en";
 const used = (s) => [s.govpass && `work: ${s.govpass[l]}`, s.saferoute && `capstone: ${s.saferoute[l]}`].filter(Boolean).join("; ");
@@ -23,7 +23,7 @@ ${skills.map((s) => `- ${s.name}: ${used(s)}`).join("\n")}
 ## Projects
 
 ${projects.map((p) => `- [${p.name}](${SITE}/projects/${p.slug}/): ${p.summary[l]} ${p.role[l]}`).join("\n")}
-
+${REPOS_PUBLIC ? `- [SafeRoute API source code](${profile.github}/Safe-Route-API): Java, Spring Boot, PostgreSQL\n- [SafeRoute app source code](${profile.github}/Safe-Route-APP): Flutter\n` : ""}
 ## Links
 
 - [Resume (PDF)](${SITE}/matheus-gomes-cv-en.pdf)
