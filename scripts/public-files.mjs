@@ -14,7 +14,7 @@ ${profile.facts.map((f) => `- ${f.label[l]}: ${f.value[l]}`).join("\n")}
 
 ## Experience
 
-${jobs.map((j) => `### ${j.title[l]}, GovPass (${j.period[l]})\n\n${j.items.map((i) => `- ${i[l]}`).join("\n")}`).join("\n\n")}
+${jobs.map((j) => `### ${j.title[l]}, GovPass (${j.period[l]})\n\n${j.items.map((i) => `- ${i.area[l]}: ${[i, ...(i.how ?? [])].map((x) => x[l]).join(" ")}${i.stack ? ` Stack: ${i.stack.join(", ")}.` : ""}`).join("\n")}`).join("\n\n")}
 
 ## Skills and where they were used
 

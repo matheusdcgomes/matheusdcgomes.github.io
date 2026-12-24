@@ -14,33 +14,35 @@
 
 ### Junior Software Developer, GovPass (Jan 2026 – Present)
 
-- Fixed a billing error that caused a 10% revenue loss and changed the calculation to run in real time.
-- Built a quoting module with a kanban board, PDF documents and customer messages.
-- Automated requests and status checks on external web portals with Selenium.
-- Built a PDF reader that extracts vehicle data and replaced manual typing.
-- Upgraded Spring Boot and moved the GitLab CI pipeline to Java 21.
+- Quotes: Built the quoting module end to end: kanban board, price tables, PDF documents with a payment QR code and customer messages. The board is in Vue 3 with drag and drop. The API loads one column at a time, with indexes made for that query. The price comes from the customer's contract. Without a contract, it uses the most specific price table. Scheduled jobs flag quotes with no answer after 3 and 7 days and pause them after 14. The list can be exported to Excel, and the PDFs can be downloaded together in a ZIP file. Stack: Java, Spring Boot, PostgreSQL, Flyway, Vue 3, TypeScript, JasperReports, JUnit, Mockito.
+- Billing: Fixed a billing error that caused a 10% revenue loss and changed the calculation to run in real time. Each charge is recorded when the event happens, instead of being generated later. A PostgreSQL advisory lock per customer and month stops two requests from recording the same charge. I also built the dashboard that compares two periods. Stack: Java, Spring Boot, JDBC, PostgreSQL, Vue 3.
+- Automation: Built four Selenium automations that send requests and check their status on external web portals. Each step of the portal is a class (Page Object), so a change on the site is fixed in one place. A nightly job closes the numbers of the day, and a dashboard shows output, queue time and failures. Stack: Java, Selenium, Spring Boot, PostgreSQL, Vue 3.
+- Documents: Built a PDF reader that extracts vehicle data, one file at a time or in batches, replacing manual typing. PDFBox extracts the text, and regular expressions find the plate, year, city and weight. In a batch, the screen shows the result of each file. I also sign PDFs with a digital certificate, following the PAdES standard. Stack: Java, PDFBox, Regex, Bouncy Castle, Vue 3.
+- Public API: Extended the public REST API used by customers, documented with OpenAPI. Added creation, search and editing of vehicles, license queries and control of the page size. Stack: Java, Spring Boot, OpenAPI.
+- Access: Added per-user permissions, per-customer features and Cloudflare Turnstile against bots. An annotation says which permission or feature the endpoint needs, and Spring AOP checks it before the method runs. On the screen, a Vue component hides what the customer does not have. The change history shows who edited each field, with the old and the new value. Stack: Spring AOP, Spring Security, PostgreSQL, Vue 3, Cloudflare Turnstile.
+- Platform: Upgraded Spring Boot from 3.3 to 3.5 and moved the GitLab CI pipeline from Java 16 to 21. Fixed what the new version broke and cleaned up the warnings it brought. Stack: Java 21, Spring Boot, Maven, GitLab CI.
 
 ### Software Developer Intern, GovPass (Jun 2025 – Dec 2025)
 
-- Worked on production code with Java, Spring Boot and SQL, including the first version of the billing routes.
-- Moved from small fixes to complete features and was hired full-time.
+- First deliveries: Worked on production code with Java, Spring Boot and SQL, including the first version of the billing routes. The routes generated the billing, checked if it already existed and deleted it when needed. Fixed the search that gets vehicle data by plate from external services. Started the PDF reader that I finished later as a full-time developer. Stack: Java, Spring Boot, SQL.
+- Growth: Moved from small fixes to complete features and was hired full-time.
 
 ## Skills and where they were used
 
-- Java: work: Main language, every day; capstone: Whole API, on Java 21
-- Spring Boot: work: Features, upgrades and scheduled jobs; capstone: Spring Boot 4 in three Maven modules
-- REST APIs: work: Public API used by customers, with OpenAPI; capstone: API that serves the mobile app
-- Spring Security: work: Permissions per user and features per customer; capstone: JWT, BCrypt and three access roles
-- PostgreSQL: work: Schema changes, queries and indexes; capstone: Schema, constraints and indexes
-- Spring Data JPA: work: Repositories and custom queries; capstone: Entities and repositories
-- JasperReports and PDF: work: Customer documents, PDF reading and digital signature
-- JUnit and Mockito: work: Tests for business rules; capstone: Tests for services and access rules
-- Selenium: work: Automation of external web portals
-- Git and GitLab CI: work: Merge requests and pipeline on Java 21; capstone: Versioned with Git
-- Docker: capstone: API, database and demo data in one command
-- AWS EC2: capstone: Deployed for the final presentation
-- Vue 3 and TypeScript: work: Screens, forms, kanban and dashboards
-- Flutter: capstone: App with maps, GPS and offline queue
+- Java: work: Main language, every day: business rules, integrations, scheduled jobs and automations; capstone: The whole API, on Java 21
+- Spring Boot: work: REST services, scheduled jobs and the upgrade from 3.3 to 3.5; capstone: Spring Boot 4, split into three Maven modules
+- REST APIs: work: Endpoints for the web app and a public API for customers, with OpenAPI; capstone: API for the mobile app, with one place to handle errors
+- Spring Security and AOP: work: Permissions per user and features per customer, checked with my own annotations; capstone: JWT login, BCrypt passwords and three access roles
+- PostgreSQL and Flyway: work: Migrations, indexes created without blocking the table and a lock against double charging; capstone: Five migrations, indexes and a unique constraint for the search grid
+- Spring Data JPA: work: Repositories with custom queries, and plain JDBC where I needed the lock; capstone: Entities and repositories in their own module
+- PDF documents: work: Reports with JasperReports, text reading with PDFBox and regex, digital signature with Bouncy Castle
+- JUnit and Mockito: work: Unit tests for quotes and pricing rules; capstone: Tests for sign-up, rescue teams, incidents, search grid and SOS time
+- Selenium: work: Four automations on external portals, organized with Page Objects
+- Git and GitLab CI: work: Branches, merge requests and the pipeline that I moved to Java 21; capstone: API and app in public repositories on GitHub
+- Docker: capstone: API, PostgreSQL and demo data up with one command
+- AWS EC2: capstone: API deployed for the final presentation
+- Vue 3 and TypeScript: work: Drag-and-drop kanban, forms, batch import and dashboards with charts
+- Flutter: capstone: App with maps, GPS, three languages and a SQLite queue for when there is no signal
 
 ## Projects
 

@@ -29,11 +29,13 @@
       "position": "Junior Software Developer",
       "startDate": "2026-01",
       "highlights": [
+        "Built the quoting module end to end: kanban board, price tables, PDF documents with a payment QR code and customer messages.",
         "Fixed a billing error that caused a 10% revenue loss and changed the calculation to run in real time.",
-        "Built a quoting module with a kanban board, PDF documents and customer messages.",
-        "Automated requests and status checks on external web portals with Selenium.",
-        "Built a PDF reader that extracts vehicle data and replaced manual typing.",
-        "Upgraded Spring Boot and moved the GitLab CI pipeline to Java 21."
+        "Built four Selenium automations that send requests and check their status on external web portals.",
+        "Built a PDF reader that extracts vehicle data, one file at a time or in batches, replacing manual typing.",
+        "Extended the public REST API used by customers, documented with OpenAPI.",
+        "Added per-user permissions, per-customer features and Cloudflare Turnstile against bots.",
+        "Upgraded Spring Boot from 3.3 to 3.5 and moved the GitLab CI pipeline from Java 16 to 21."
       ]
     },
     {
@@ -60,85 +62,85 @@
     {
       "name": "Java",
       "keywords": [
-        "work: Main language, every day; capstone: Whole API, on Java 21"
+        "work: Main language, every day: business rules, integrations, scheduled jobs and automations; capstone: The whole API, on Java 21"
       ]
     },
     {
       "name": "Spring Boot",
       "keywords": [
-        "work: Features, upgrades and scheduled jobs; capstone: Spring Boot 4 in three Maven modules"
+        "work: REST services, scheduled jobs and the upgrade from 3.3 to 3.5; capstone: Spring Boot 4, split into three Maven modules"
       ]
     },
     {
       "name": "REST APIs",
       "keywords": [
-        "work: Public API used by customers, with OpenAPI; capstone: API that serves the mobile app"
+        "work: Endpoints for the web app and a public API for customers, with OpenAPI; capstone: API for the mobile app, with one place to handle errors"
       ]
     },
     {
-      "name": "Spring Security",
+      "name": "Spring Security and AOP",
       "keywords": [
-        "work: Permissions per user and features per customer; capstone: JWT, BCrypt and three access roles"
+        "work: Permissions per user and features per customer, checked with my own annotations; capstone: JWT login, BCrypt passwords and three access roles"
       ]
     },
     {
-      "name": "PostgreSQL",
+      "name": "PostgreSQL and Flyway",
       "keywords": [
-        "work: Schema changes, queries and indexes; capstone: Schema, constraints and indexes"
+        "work: Migrations, indexes created without blocking the table and a lock against double charging; capstone: Five migrations, indexes and a unique constraint for the search grid"
       ]
     },
     {
       "name": "Spring Data JPA",
       "keywords": [
-        "work: Repositories and custom queries; capstone: Entities and repositories"
+        "work: Repositories with custom queries, and plain JDBC where I needed the lock; capstone: Entities and repositories in their own module"
       ]
     },
     {
-      "name": "JasperReports and PDF",
+      "name": "PDF documents",
       "keywords": [
-        "work: Customer documents, PDF reading and digital signature"
+        "work: Reports with JasperReports, text reading with PDFBox and regex, digital signature with Bouncy Castle"
       ]
     },
     {
       "name": "JUnit and Mockito",
       "keywords": [
-        "work: Tests for business rules; capstone: Tests for services and access rules"
+        "work: Unit tests for quotes and pricing rules; capstone: Tests for sign-up, rescue teams, incidents, search grid and SOS time"
       ]
     },
     {
       "name": "Selenium",
       "keywords": [
-        "work: Automation of external web portals"
+        "work: Four automations on external portals, organized with Page Objects"
       ]
     },
     {
       "name": "Git and GitLab CI",
       "keywords": [
-        "work: Merge requests and pipeline on Java 21; capstone: Versioned with Git"
+        "work: Branches, merge requests and the pipeline that I moved to Java 21; capstone: API and app in public repositories on GitHub"
       ]
     },
     {
       "name": "Docker",
       "keywords": [
-        "capstone: API, database and demo data in one command"
+        "capstone: API, PostgreSQL and demo data up with one command"
       ]
     },
     {
       "name": "AWS EC2",
       "keywords": [
-        "capstone: Deployed for the final presentation"
+        "capstone: API deployed for the final presentation"
       ]
     },
     {
       "name": "Vue 3 and TypeScript",
       "keywords": [
-        "work: Screens, forms, kanban and dashboards"
+        "work: Drag-and-drop kanban, forms, batch import and dashboards with charts"
       ]
     },
     {
       "name": "Flutter",
       "keywords": [
-        "capstone: App with maps, GPS and offline queue"
+        "capstone: App with maps, GPS, three languages and a SQLite queue for when there is no signal"
       ]
     }
   ],

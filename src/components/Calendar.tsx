@@ -31,6 +31,7 @@ export function Calendar({ lang, end, months = false }: { lang: Lang; end: strin
     return { time, key, count: (data.github[key] ?? 0) + (data.gitlab[key] ?? 0), column: Math.floor((time - start) / DAY / 7) };
   });
   const total = days.reduce((sum, d) => sum + d.count, 0);
+  const active = days.filter((d) => d.count > 0).length;
   const byMonth = Object.entries(days.reduce<Days>((all, d) => ({ ...all, [d.key.slice(0, 7)]: (all[d.key.slice(0, 7)] ?? 0) + d.count }), {}));
   const monthName = (key: string, year: boolean) =>
     new Date(`${key}-01T00:00:00Z`).toLocaleDateString(locale, { month: year ? "long" : "short", ...(year ? { year: "numeric" } : {}), timeZone: "UTC" }).replace(".", "");
@@ -39,7 +40,9 @@ export function Calendar({ lang, end, months = false }: { lang: Lang; end: strin
 
   return (
     <div>
-      <p><strong>{total}</strong> {t.contribTitle}</p>
+      <dl className="numbers">
+        {([[total, t.contribTitle], [active, t.activeDays]] as const).map(([n, label]) => <div key={label}><dt>{label}</dt><dd>{n}</dd></div>)}
+      </dl>
       <div className="cal" tabIndex={0} role="region" aria-label={t.contributions}>
         <svg viewBox={`0 0 ${width} 88`} role="img" aria-label={`${total} ${t.contribTitle}`}>
           {labels.map((d) => <text key={d.key} x={d.column * 10} y={10}>{monthName(d.key.slice(0, 7), false)}</text>)}

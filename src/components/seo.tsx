@@ -18,7 +18,7 @@ export function PersonData({ lang }: { lang: Lang }) {
     "@type": "ProfilePage",
     inLanguage: lang === "en" ? "en" : "pt-BR",
     mainEntity: {
-      "@type": "Person", name: profile.name, jobTitle: profile.role[lang], description: profile.intro[lang], url: SITE,
+      "@type": "Person", name: profile.name, jobTitle: profile.role[lang], description: profile.intro[lang], url: SITE, image: `${SITE}/matheus-gomes.webp`,
       email: `mailto:${profile.email}`, sameAs: [profile.linkedin, profile.github],
       address: { "@type": "PostalAddress", addressLocality: "Curitiba", addressRegion: "PR", addressCountry: "BR" },
       worksFor: { "@type": "Organization", name: "GovPass" },

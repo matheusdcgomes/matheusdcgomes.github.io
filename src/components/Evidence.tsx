@@ -1,27 +1,30 @@
-import { Fragment } from "react";
-import { groups, path, skills, ui, type Lang, type Skill } from "@/data/content";
+import { groups, skillName, skills, ui, type Lang, type Skill } from "@/data/content";
+import { Tech } from "./Tech";
 
 export function Evidence({ lang }: { lang: Lang }) {
   const t = ui[lang];
-  const cell = (label: string, text?: Record<Lang, string>) =>
-    text ? <td className="yes" data-label={label}>{text[lang]}</td> : <td className="no">{t.notUsed}</td>;
   return (
-    <table className="evidence">
-      <thead><tr><th scope="col">{t.skill}</th><th scope="col">{t.atWork}</th><th scope="col">{t.capstone}</th></tr></thead>
-      <tbody>
+    <>
+      <ul className="key">
+        <li><i className="work" aria-hidden="true" />{t.atWork}</li>
+        <li><i className="capstone" aria-hidden="true" />{t.capstone}</li>
+      </ul>
+      <div className="skills">
         {(Object.keys(groups) as Skill["group"][]).map((group) => (
-          <Fragment key={group}>
-            <tr className="grouprow"><th colSpan={3} scope="rowgroup">{groups[group][lang]}</th></tr>
+          <section key={group}>
+            <h3 className="group">{groups[group][lang]}</h3>
             {skills.filter((s) => s.group === group).map((s) => (
-              <tr key={s.slug}>
-                <th scope="row"><a href={path(lang, `/skills/#${s.slug}`)}>{s.name}</a></th>
-                {cell(t.atWork, s.govpass)}
-                {cell(t.capstone, s.saferoute)}
-              </tr>
+              <div className="skill" id={s.slug} key={s.slug}>
+                <h4><Tech name={s.name} size={30} />{skillName(lang, s.name)}</h4>
+                <ul>
+                  {s.govpass && <li><i className="work" aria-hidden="true" /><span className="sr">{t.atWork}: </span>{s.govpass[lang]}</li>}
+                  {s.saferoute && <li><i className="capstone" aria-hidden="true" /><span className="sr">{t.capstone}: </span>{s.saferoute[lang]}</li>}
+                </ul>
+              </div>
             ))}
-          </Fragment>
+          </section>
         ))}
-      </tbody>
-    </table>
+      </div>
+    </>
   );
 }
