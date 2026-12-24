@@ -53,6 +53,6 @@
 
 - [Resume (PDF)](https://matheusdcgomes.github.io/matheus-gomes-cv-en.pdf)
 - [Resume (JSON)](https://matheusdcgomes.github.io/resume.json)
-- [LinkedIn](https://www.linkedin.com/in/matheusgomesdev/)
+- [LinkedIn](https://www.linkedin.com/in/matheusdcgomes/)
 - [GitHub](https://github.com/matheusdcgomes)
 - [Portuguese version](https://matheusdcgomes.github.io/pt/)
