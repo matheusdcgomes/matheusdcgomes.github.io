@@ -14,7 +14,7 @@
 
 ### Junior Software Developer, GovPass (Jan 2026 – Present)
 
-- Fixed the billing calculation and changed it to run in real time, so invoices match what was used.
+- Fixed a billing error that caused a 10% revenue loss and changed the calculation to run in real time.
 - Built a quoting module with a kanban board, PDF documents and customer messages.
 - Automated requests and status checks on external web portals with Selenium.
 - Built a PDF reader that extracts vehicle data and replaced manual typing.

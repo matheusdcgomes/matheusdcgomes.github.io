@@ -30,7 +30,7 @@ export const jobs = [
     title: { en: "Junior Software Developer", pt: "Desenvolvedor de Software Júnior" } as Text,
     period: { en: "Jan 2026 – Present", pt: "Jan 2026 – atual" } as Text,
     items: [
-      { en: "Fixed the billing calculation and changed it to run in real time, so invoices match what was used.", pt: "Corrigi o cálculo do faturamento e passei a conta para tempo real, para a cobrança bater com o que foi usado." },
+      { en: "Fixed a billing error that caused a 10% revenue loss and changed the calculation to run in real time.", pt: "Corrigi um erro no faturamento que causava 10% de perda de receita e passei o cálculo para tempo real." },
       { en: "Built a quoting module with a kanban board, PDF documents and customer messages.", pt: "Criei um módulo de orçamentos com quadro kanban, documentos em PDF e mensagens para o cliente." },
       { en: "Automated requests and status checks on external web portals with Selenium.", pt: "Automatizei solicitações e consultas em portais externos com Selenium." },
       { en: "Built a PDF reader that extracts vehicle data and replaced manual typing.", pt: "Criei um leitor de PDF que extrai dados de veículos e substituiu a digitação manual." },
@@ -119,7 +119,7 @@ export const projects: Project[] = [
     sections: [
       { title: { en: "Billing", pt: "Faturamento" }, items: [
         { en: "First version of the billing routes, as an intern.", pt: "Primeira versão das rotas de faturamento, ainda como estagiário." },
-        { en: "Calculation fixed and changed to run in real time.", pt: "Cálculo corrigido e passado para tempo real." },
+        { en: "Error that caused a 10% revenue loss fixed, with the calculation now in real time.", pt: "Erro que causava 10% de perda de receita corrigido, com o cálculo agora em tempo real." },
         { en: "Dashboard that compares two periods.", pt: "Painel que compara dois períodos." },
       ] },
       { title: { en: "Quotes", pt: "Orçamentos" }, items: [
